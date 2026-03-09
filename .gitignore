@@ -1,0 +1,37 @@
+# 环境与密钥
+.env
+.env.local
+*.pem
+
+# 系统与编辑器
+.DS_Store
+.cursor/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+*.egg-info/
+.eggs/
+
+# 本地数据库（可按需取消注释以提交空库或示例）
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / 前端（与 frontend/.gitignore 互补）
+node_modules/
+dist/
+*.local
+
+# 数据目录（体积大，本地或通过脚本生成）
+data/
+
+# 日志与临时
+logs/
+*.log
+.cache/

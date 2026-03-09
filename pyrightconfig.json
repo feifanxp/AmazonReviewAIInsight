@@ -1,0 +1,8 @@
+{
+  "include": ["backend"],
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonVersion": "3.10",
+  "reportMissingImports": false,
+  "reportMissingModuleSource": false
+}
